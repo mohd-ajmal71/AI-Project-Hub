@@ -11,13 +11,6 @@ def show():
 
     st.divider()
 
-    import os
-
-    st.write("Current Folder:", os.getcwd())
-    st.write("Models folder exists:", os.path.exists("models"))
-    st.write("movies.pkl exists:", os.path.exists("models/movies.pkl"))
-
-
     movies = pickle.load(open("models/movies.pkl", "rb"))
     similarity = pickle.load(open("models/similarity.pkl", "rb"))
 
